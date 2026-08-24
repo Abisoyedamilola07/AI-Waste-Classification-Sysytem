@@ -1,4 +1,5 @@
-AI-Driven Waste Classification System ♻️
+## AI-Driven Waste Classification System ♻️
+
 An intelligent image classification system built using Deep Learning and Transfer Learning to automatically categorize waste materials into specific recycling classes (Cardboard, Glass, and Plastic). This project serves as a foundational prototype for automated waste-sorting infrastructure and sustainable technology solutions.
 
 🚀 What It Is Meant To Do
