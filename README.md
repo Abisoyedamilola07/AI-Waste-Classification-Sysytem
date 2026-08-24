@@ -1,5 +1,6 @@
-<img width="954" height="2560" alt="WhatsApp Image 2026-08-19 at 10 33 57 AM" src="https://github.com/user-attachments/assets/c7e5d6bc-9870-4f91-a2ed-2160dca067db" />
-<img width="720" height="1640" alt="homepage" src="https://github.com/user-attachments/assets/822037c7-c144-4a03-b5a2-09c51a31e5a6" />
+<img width="561" height="1280" alt="class page" src="https://github.com/user-attachments/assets/2fd147b9-50a5-409b-9bfb-830da6b197ab" />
+<img width="720" height="1640" alt="homepage" src="https://github.com/user-attachments/assets/b9e5c826-9444-4709-b220-9839cd1c883b" />
+
 ## AI-Driven Waste Classification System ♻️
 
 An intelligent image classification system built using Deep Learning and Transfer Learning to automatically categorize waste materials into specific recycling classes (Cardboard, Glass, and Plastic). This project serves as a foundational prototype for automated waste-sorting infrastructure and sustainable technology solutions.
